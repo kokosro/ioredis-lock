@@ -1,0 +1,46 @@
+{
+  "name": "@kokosro/ioredis-lock",
+  "version": "0.0.1",
+  "description": "",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.js.map",
+    "!dist/examples.*",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsx ./example.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kokosro/ioredis-lock.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "AGPL-3.0",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kokosro/ioredis-lock/issues"
+  },
+  "homepage": "https://github.com/kokosro/ioredis-lock#readme",
+  "devDependencies": {
+    "@types/node": "^22.17.1",
+    "prettier": "^3.5.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "ioredis": ">=5.0.0",
+    "typescript": ">=4.0.0"
+  }
+}
